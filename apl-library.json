@@ -1,20 +1,20 @@
 {
-  "name": "junit_xml_2",
-  "package": "junit-xml-2",
-  "version": "1.0.0",
-  "title": "مكتبة junit_xml_2 — مكتبة junit_xml_2 للغة APL للغة APL",
-  "description": "مكتبة junit_xml_2 للغة APL. كلمات عربية للغة APL تلف حزمة junit_xml_2.",
-  "entry": "junit_xml_2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "junit-xml-2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "junit_xml_2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-junit_xml_2"
+ "name": "junit_xml_2",
+ "package": "junit-xml-2",
+ "version": "1.0.0",
+ "title": "مكتبة junit_xml_2 للغة APL",
+ "description": "مكتبة junit_xml_2 للغة APL. كلمات عربية للغة APL تلف حزمة junit_xml_2.",
+ "entry": "junit_xml_2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "junit-xml-2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "junit_xml_2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-junit_xml_2"
 }
